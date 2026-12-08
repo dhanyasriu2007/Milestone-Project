@@ -1,0 +1,44 @@
+# MoneyMate — Income & Expense Tracker
+A responsive browser-based income and expense tracker built with **HTML5, CSS3 and vanilla JavaScript (ES6+)**.
+
+## Features
+
+- Add income and expense transactions with description, amount, category and date.
+- Summary cards for total income, total expenses and current balance.
+- Delete individual transactions or clear all transactions.
+- Filter the transaction list by income or expense.
+- Form validation with clear error messages.
+- Saves transactions in browser `localStorage`.
+- Responsive layout for desktop, tablet and mobile.
+- Optional dark/light theme toggle.
+
+## Project files
+
+- `index.html` — semantic page structure and accessible form.
+- `style.css` — layout, styling and responsive media queries.
+- `script.js` — transaction logic, DOM updates, validation and localStorage.
+
+## Run locally
+
+1. Download or clone this project.
+2. Open the project folder.
+3. Double-click `index.html`, or open it using VS Code Live Server.
+4. Add an income or expense to test the tracker.
+
+No package installation or external library is required.
+
+## Technologies
+
+HTML5 · CSS3 · JavaScript (ES6+) · DOM API · localStorage · Git/GitHub
+
+## AI usage note
+
+AI assistance was used to help draft and organize the starter implementation and documentation. Review and understand the code, test it yourself, and make any changes required by your trainer before submission.
+
+## Before submitting
+
+- Replace or customize the app name and design if desired.
+- Test adding, deleting, filtering and refreshing the page.
+- Add your own screenshots to this README.
+- Create a public GitHub repository and commit your work regularly.
+- Deploy the static site using GitHub Pages, Netlify or Vercel and add the live URL here.
